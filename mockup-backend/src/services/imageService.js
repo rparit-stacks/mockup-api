@@ -49,9 +49,27 @@ async function normalizeImage(imageBuffer) {
  */
 async function loadMockup(templatePath = null) {
   try {
-    const mockupPath = templatePath || 
-      process.env.MOCKUP_TEMPLATE_PATH || 
-      path.join(__dirname, '../../assets/mockups/default-mockup.png');
+    const mockupsDir = path.join(__dirname, '../../assets/mockups');
+    let mockupPath = templatePath || process.env.MOCKUP_TEMPLATE_PATH;
+
+    if (!mockupPath) {
+      const defaultPath = path.join(mockupsDir, 'default-mockup.png');
+      try {
+        await fs.access(defaultPath);
+        mockupPath = defaultPath;
+      } catch {
+        // Fallback: use first .png in assets/mockups (e.g. a1.png, a2.png)
+        const entries = await fs.readdir(mockupsDir);
+        const firstPng = entries
+          .filter((e) => e.endsWith('.png'))
+          .sort()[0];
+        if (firstPng) {
+          mockupPath = path.join(mockupsDir, firstPng);
+        } else {
+          mockupPath = defaultPath; // will throw below with clear path
+        }
+      }
+    }
 
     // Check if file exists
     try {

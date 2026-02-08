@@ -4,7 +4,8 @@ Place your transparent PNG mockup template files in this directory.
 
 ## Default Template
 
-The default template should be named `default-mockup.png` and should be a transparent PNG file.
+- Preferred: name your main template `default-mockup.png` (transparent PNG).
+- **Fallback:** If `default-mockup.png` is missing, the API uses the first `.png` file in this folder (e.g. `a1.png`). So you can use `a1.png`, `a2.png`, etc. without renaming.
 
 ## Template Requirements
 
