@@ -1,0 +1,21 @@
+{"location":"ProductService.getAllProducts","message":"entry","data":{"status":null,"type":null,"categoryId":null,"hasEmail":true,"isAdmin":false},"timestamp":1770563630609,"hypothesisId":"H4,H5"}
+{"location":"ProductService.getAllProducts","message":"exit","data":{"resultSize":3},"timestamp":1770563632041,"hypothesisId":"H4,H5"}
+{"location":"ProductController.getAllProducts","message":"products response","data":{"status":null,"type":null,"categoryId":null,"email":"rohitparit1934@gmail.com","isAdmin":false,"productCount":3},"timestamp":1770563632042,"hypothesisId":"H2,H3,H4"}
+{"location":"ProductService.getAllProducts","message":"entry","data":{"status":null,"type":null,"categoryId":null,"hasEmail":true,"isAdmin":false},"timestamp":1770563872987,"hypothesisId":"H4,H5"}
+{"location":"ProductService.getAllProducts","message":"exit","data":{"resultSize":3},"timestamp":1770563874416,"hypothesisId":"H4,H5"}
+{"location":"ProductController.getAllProducts","message":"products response","data":{"status":null,"type":null,"categoryId":null,"email":"rohitparit1934@gmail.com","isAdmin":false,"productCount":3},"timestamp":1770563874416,"hypothesisId":"H2,H3,H4"}
+{"location":"ProductService.getAllProducts","message":"entry","data":{"status":null,"type":null,"categoryId":null,"hasEmail":true,"isAdmin":false},"timestamp":1770563964736,"hypothesisId":"H4,H5"}
+{"location":"ProductService.getAllProducts","message":"exit","data":{"resultSize":3},"timestamp":1770563966192,"hypothesisId":"H4,H5"}
+{"location":"ProductController.getAllProducts","message":"products response","data":{"status":null,"type":null,"categoryId":null,"email":"rohitparit1934@gmail.com","isAdmin":false,"productCount":3},"timestamp":1770563966193,"hypothesisId":"H2,H3,H4"}
+{"location":"ProductService.getAllProducts","message":"entry","data":{"status":null,"type":null,"categoryId":null,"hasEmail":true,"isAdmin":false},"timestamp":1770564812386,"hypothesisId":"H4,H5"}
+{"location":"ProductService.getAllProducts","message":"exit","data":{"resultSize":3},"timestamp":1770564813817,"hypothesisId":"H4,H5"}
+{"location":"ProductController.getAllProducts","message":"products response","data":{"status":null,"type":null,"categoryId":null,"email":"rohitparit1934@gmail.com","isAdmin":false,"productCount":3},"timestamp":1770564813817,"hypothesisId":"H2,H3,H4"}
+{"location":"ProductService.getAllProducts","message":"entry","data":{"status":"ACTIVE","type":null,"categoryId":null,"hasEmail":true,"isAdmin":false},"timestamp":1770565296831,"hypothesisId":"H4,H5"}
+{"location":"ProductService.getAllProducts","message":"entry","data":{"status":null,"type":null,"categoryId":null,"hasEmail":true,"isAdmin":false},"timestamp":1770565299199,"hypothesisId":"H4,H5"}
+{"location":"ProductService.getAllProducts","message":"exit","data":{"resultSize":3},"timestamp":1770565299492,"hypothesisId":"H4,H5"}
+{"location":"ProductController.getAllProducts","message":"products response","data":{"status":"ACTIVE","type":null,"categoryId":null,"email":"rohitparit1934@gmail.com","isAdmin":false,"productCount":3},"timestamp":1770565299493,"hypothesisId":"H2,H3,H4"}
+{"location":"ProductService.getAllProducts","message":"exit","data":{"resultSize":3},"timestamp":1770565300861,"hypothesisId":"H4,H5"}
+{"location":"ProductController.getAllProducts","message":"products response","data":{"status":null,"type":null,"categoryId":null,"email":"rohitparit1934@gmail.com","isAdmin":false,"productCount":3},"timestamp":1770565300861,"hypothesisId":"H2,H3,H4"}
+{"location":"ProductService.getAllProducts","message":"entry","data":{"status":"ACTIVE","type":null,"categoryId":null,"hasEmail":true,"isAdmin":false},"timestamp":1770565420431,"hypothesisId":"H4,H5"}
+{"location":"ProductService.getAllProducts","message":"exit","data":{"resultSize":3},"timestamp":1770565422597,"hypothesisId":"H4,H5"}
+{"location":"ProductController.getAllProducts","message":"products response","data":{"status":"ACTIVE","type":null,"categoryId":null,"email":"rohitparit1934@gmail.com","isAdmin":false,"productCount":3},"timestamp":1770565422598,"hypothesisId":"H2,H3,H4"}
